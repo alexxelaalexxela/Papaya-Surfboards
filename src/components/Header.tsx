@@ -27,11 +27,11 @@ const Header = () => {
           <Link to="/" className="flex items-center space-x-3 group" title="Go to homepage">
             <img 
               src={banyuLogo} 
-              alt="BANYU Surfboards" 
+              alt="Papaya Surfboards" 
               className="h-10 w-10 transition-transform group-hover:scale-105"
             />
             <div>
-              <h1 className="font-serif text-xl font-bold text-foreground">BANYU</h1>
+              <h1 className="font-serif text-xl font-bold text-foreground">PAPAYA</h1>
               <p className="text-xs text-muted-foreground -mt-1">SURFBOARDS</p>
             </div>
           </Link>
@@ -59,7 +59,7 @@ const Header = () => {
           {/* CTA Button */}
           <div className="hidden md:block">
             <Button asChild variant="outline">
-              <Link to="/custom">Order a Board</Link>
+              <Link to="/custom">Order a Surfboard</Link>
             </Button>
           </div>
 
@@ -93,7 +93,7 @@ const Header = () => {
                 </Link>
               ))}
               <Button asChild variant="outline" className="mt-4">
-                <Link to="/contact">Order a Board</Link>
+                <Link to="/contact">Contact Papaya</Link>
               </Button>
             </div>
           </nav>

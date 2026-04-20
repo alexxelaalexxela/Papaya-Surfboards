@@ -25,7 +25,7 @@ const BoardGrid = () => {
             <div className="w-24 h-1 bg-ocean-medium mx-auto mb-6"></div>
             <p className="text-lg text-muted-foreground max-w-3xl mx-auto leading-relaxed">
               Each board is carefully crafted to match specific wave conditions and riding styles. 
-              From playful fish to powerful guns, find your perfect ride.
+              From playful fish to high-performance shortboards, find your perfect ride with Papaya Surfboards.
             </p>
           </div>
 
@@ -39,7 +39,7 @@ const BoardGrid = () => {
                   <CardTitle className="text-lg font-serif">5’10 – 6’6 (jusqu’à 66L)</CardTitle>
                 </CardHeader>
                 <CardContent className="text-xl font-bold text-ocean-deep">
-                  {new Intl.NumberFormat('id-ID', { style: 'currency', currency: 'IDR', maximumFractionDigits: 0 }).format(6500000)}
+                  {new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 }).format(550)}
                 </CardContent>
               </Card>
               <Card className="border">
@@ -47,7 +47,7 @@ const BoardGrid = () => {
                   <CardTitle className="text-lg font-serif">6’8 – 7’0 (jusqu’à 70L)</CardTitle>
                 </CardHeader>
                 <CardContent className="text-xl font-bold text-ocean-deep">
-                  {new Intl.NumberFormat('id-ID', { style: 'currency', currency: 'IDR', maximumFractionDigits: 0 }).format(7000000)}
+                  {new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 }).format(620)}
                 </CardContent>
               </Card>
               <Card className="border">
@@ -55,7 +55,7 @@ const BoardGrid = () => {
                   <CardTitle className="text-lg font-serif">72–80L</CardTitle>
                 </CardHeader>
                 <CardContent className="text-xl font-bold text-ocean-deep">
-                  {new Intl.NumberFormat('id-ID', { style: 'currency', currency: 'IDR', maximumFractionDigits: 0 }).format(8000000)}
+                  {new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 }).format(700)}
                 </CardContent>
               </Card>
               <Card className="border">
@@ -63,7 +63,7 @@ const BoardGrid = () => {
                   <CardTitle className="text-lg font-serif">82–90L</CardTitle>
                 </CardHeader>
                 <CardContent className="text-xl font-bold text-ocean-deep">
-                  {new Intl.NumberFormat('id-ID', { style: 'currency', currency: 'IDR', maximumFractionDigits: 0 }).format(10000000)}
+                  {new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 }).format(850)}
                 </CardContent>
               </Card>
             </div>
@@ -243,7 +243,7 @@ const BoardGrid = () => {
               <div className="flex gap-4 mt-6">
                 <Button 
                   className="flex-1 ocean-gradient text-white"
-                  onClick={() => window.open(`https://wa.me/62081236302148?text=Hello%20BANYU,%20I'm%20interested%20in%20the%20${selectedBoard.name}%20board.%20Please%20send%20me%20more%20information.`, '_blank')}
+                  onClick={() => window.open(`https://wa.me/50368603250?text=Hello%20Papaya%20Surfboards,%20I'm%20interested%20in%20the%20${selectedBoard.name}%20board.%20Please%20send%20me%20more%20information.`, '_blank')}
                 >
                   Order This Board
                 </Button>

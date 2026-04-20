@@ -13,7 +13,7 @@ const Lessons = () => {
         <div className="container mx-auto px-4">
           <div className="text-center mb-12">
             <h1 className="font-serif text-4xl md:text-5xl font-bold">Surf Lessons</h1>
-            <p className="text-muted-foreground mt-3 max-w-2xl mx-auto">Book a lesson that fits your level. All lessons include equipment and are run by experienced local instructors.</p>
+            <p className="text-muted-foreground mt-3 max-w-2xl mx-auto">Book a lesson that fits your level at Papaya Surfboards Playa, El Salvador. All lessons include equipment and experienced local instructors.</p>
           </div>
 
           <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -33,7 +33,7 @@ const Lessons = () => {
                     {new Intl.NumberFormat('id-ID', { style: 'currency', currency: 'IDR', maximumFractionDigits: 0 }).format(item.price)}{item.perPerson ? ' / person' : ''}
                   </div>
                   <Button asChild className="mt-4 w-full">
-                    <a href={`https://wa.me/62081236302148?text=${encodeURIComponent(`Hello BANYU, I'd like to book: ${item.type} (${item.duration}). Level: ${item.level}.`)}`}>
+                    <a href={`https://wa.me/50368603250?text=${encodeURIComponent(`Hello Papaya Surfboards, I'd like to book: ${item.type} (${item.duration}). Level: ${item.level}.`)}`}>
                       Book on WhatsApp
                     </a>
                   </Button>

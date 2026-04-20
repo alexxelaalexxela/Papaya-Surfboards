@@ -19,23 +19,23 @@ const Hero = () => {
       <div className="relative z-10 text-center text-white max-w-4xl mx-auto px-4">
         <img 
           src={banyuLogo}
-          alt="BANYU Surfboards"
+          alt="Papaya Surfboards"
           className="h-24 w-24 md:h-32 md:w-32 mx-auto mb-6 drop-shadow-lg"
         />
         <a
-          href="https://www.google.com/maps/search/?api=1&query=Banyu%20Surfboards%2C%20Pengembur%2C%20Pujut%2C%20Central%20Lombok%20Regency%2C%20West%20Nusa%20Tenggara%2083573"
+          href="https://www.google.com/maps/search/?api=1&query=Papaya%20Surfboards%20Playa%2C%20El%20Salvador"
           target="_blank"
           rel="noreferrer"
           className="inline-flex items-center justify-center mb-6 hover:underline"
         >
           <MapPin className="h-5 w-5 mr-2" />
           <span className="text-sm font-medium tracking-wide uppercase">
-            Banyu Surfboards, Pengembur
+            Papaya Surfboards Playa, El Salvador
           </span>
         </a>
         
-        <h1 className="font-serif text-5xl md:text-7xl font-bold mb-4 leading-tight">BANYU Surfboards</h1>
-        <p className="text-lg md:text-xl opacity-90 mb-10 max-w-2xl mx-auto leading-relaxed">Lombok's 1st Shaping Bay — Handshaped Custom Boards</p>
+        <h1 className="font-serif text-5xl md:text-7xl font-bold mb-4 leading-tight">Papaya Surfboards</h1>
+        <p className="text-lg md:text-xl opacity-90 mb-10 max-w-2xl mx-auto leading-relaxed">Surfboards, rentals, lessons, and repairs in Playa, El Salvador.</p>
         
         {/* CTA Buttons */}
         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">

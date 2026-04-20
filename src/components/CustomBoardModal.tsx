@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { X, Save, Mail, MessageCircle } from 'lucide-react';
+import { Save, MessageCircle } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
@@ -50,42 +50,8 @@ const CustomBoardModal = ({ isOpen, onClose }: CustomBoardModalProps) => {
     setFormData(prev => ({ ...prev, [field]: value }));
   };
 
-  const generateEmailBody = () => {
-    return encodeURIComponent(`
-BANYU Custom Board Request
-
-Personal Information:
-- Name: ${formData.name}
-
-Physical Specs:
-- Height: ${formData.height}
-- Weight: ${formData.weight}
-- Surf Level: ${formData.surfLevel}
-
-Board Requirements:
-- Wave Type: ${formData.waveType}
-- Board Type: ${formData.boardType}
-- Length: ${formData.length}
-- Width: ${formData.width}
-- Thickness: ${formData.thickness}
-
-Artwork:
-- Description: ${formData.artworkDescription}
-
-Budget: ${formData.budget}
-
-Additional Notes:
-${formData.additionalNotes}
-
-Please provide a detailed quote and timeline for this custom board.
-
-Best regards,
-${formData.name}
-    `);
-  };
-
   const generateWhatsAppMessage = () => {
-    return encodeURIComponent(`Hello BANYU! I'd like to order a custom board:
+    return encodeURIComponent(`Hello Papaya Surfboards! I'd like to order a custom board:
 
 📋 Personal Info:
 Name: ${formData.name}
@@ -130,21 +96,6 @@ Please send me a quote and timeline!`);
     }
   };
 
-  const handleEmailSubmit = () => {
-    if (!formData.name) {
-      toast({
-        title: "Missing Information",
-        description: "Please fill in your name.",
-        variant: "destructive"
-      });
-      return;
-    }
-    
-    const mailtoUrl = `mailto:hello@banyu-surfboards.com?subject=BANYU Custom Board Request&body=${generateEmailBody()}`;
-    window.location.href = mailtoUrl;
-    handleSaveLocally();
-  };
-
   const handleWhatsAppSubmit = () => {
     if (!formData.name) {
       toast({
@@ -155,7 +106,7 @@ Please send me a quote and timeline!`);
       return;
     }
     
-    const whatsappUrl = `https://wa.me/62081236302148?text=${generateWhatsAppMessage()}`;
+    const whatsappUrl = `https://wa.me/50368603250?text=${generateWhatsAppMessage()}`;
     window.open(whatsappUrl, '_blank');
     handleSaveLocally();
   };
@@ -364,17 +315,8 @@ Please send me a quote and timeline!`);
         {/* Action Buttons */}
         <div className="flex flex-col sm:flex-row gap-3 mt-6 pt-6 border-t">
           <Button
-            onClick={handleEmailSubmit}
-            className="flex-1 ocean-gradient text-white"
-          >
-            <Mail className="w-4 h-4 mr-2" />
-            Send via Email
-          </Button>
-          
-          <Button
             onClick={handleWhatsAppSubmit}
-            variant="outline"
-            className="flex-1"
+            className="flex-1 ocean-gradient text-white"
           >
             <MessageCircle className="w-4 h-4 mr-2" />
             Send via WhatsApp

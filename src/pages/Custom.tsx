@@ -85,7 +85,7 @@ const Custom = () => {
 
   const composeWhatsAppMessage = () => {
     const lines = [
-      'BANYU Custom Surfboard Request',
+      'Papaya Surfboards Custom Surfboard Request',
       '',
       'Personal Information:',
       `- Name: ${formData.name}`,
@@ -129,7 +129,7 @@ const Custom = () => {
   const handleSubmitWhatsApp = () => {
     if (!formData.name) return;
     const msg = composeWhatsAppMessage();
-    const url = `https://wa.me/62081236302148?text=${msg}`;
+    const url = `https://wa.me/50368603250?text=${msg}`;
     window.open(url, '_blank');
   };
 
@@ -142,7 +142,7 @@ const Custom = () => {
           <div className="max-w-3xl mx-auto text-center mb-12">
             <h1 className="font-serif text-4xl md:text-5xl font-bold mb-4">Looking for something special?</h1>
             <p className="text-muted-foreground">
-              We're here for you. Browse some of our favorite models, artwork, and fill out our custom surfboard order form below.
+              We are here for you at Papaya Surfboards Playa, El Salvador. Browse some of our favorite models and fill out our custom surfboard order form below.
             </p>
           </div>
 

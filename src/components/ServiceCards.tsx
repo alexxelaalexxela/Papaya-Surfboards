@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Waves, Palette, Wrench, MapPin, GraduationCap, ArrowRight } from 'lucide-react';
+import { Waves, Wrench, MapPin, GraduationCap, ArrowRight } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import CustomBoardModal from './CustomBoardModal';
@@ -13,7 +13,7 @@ const ServiceCards = () => {
     {
       icon: Waves,
       title: 'Custom Boards',
-      description: 'Bespoke surfboards crafted to your exact specifications — shape, size, fins, artwork.',
+      description: 'Bespoke surfboards crafted to your exact specifications - shape, size, and fins.',
       features: ['Personal consultation', 'Custom dimensions', 'Premium materials', 'Craftsmanship guarantee'],
       cta: 'Order a Custom Board',
       action: () => window.location.assign('/custom'),
@@ -31,7 +31,7 @@ const ServiceCards = () => {
     {
       icon: MapPin,
       title: 'Board Rental',
-      description: 'High-quality rental boards for all skill levels. Perfect for testing different shapes or extended surf trips in Lombok.',
+      description: 'High-quality rental boards for all skill levels. Perfect for testing shapes during your trip in El Salvador.',
       features: ['Daily & weekly rates', 'All skill levels', 'Quality boards', 'Local delivery'],
       cta: 'Browse Rentals',
       action: () => window.location.assign('/rentals'),
@@ -40,28 +40,10 @@ const ServiceCards = () => {
     {
       icon: GraduationCap,
       title: 'Surf Lessons',
-      description: 'Learn to surf or improve your skills with ISA-certified instructors who know Lombok\'s waves like the back of their hand.',
+      description: 'Learn to surf or improve your skills with experienced instructors who know Playa El Salvador conditions.',
       features: ['Certified instructors', 'All skill levels', 'Small groups', 'Equipment included'],
       cta: 'View Lessons',
       action: () => window.location.assign('/lessons'),
-      gradient: 'wood-gradient'
-    },
-    {
-      icon: MapPin,
-      title: 'Boat Trips',
-      description: 'Boat rental and surf trips to inside/outside spots.',
-      features: ['Inside spot: 200k', 'Outside spot: 300k', 'Private rental available'],
-      cta: 'Plan a Trip',
-      action: () => window.location.assign('/rentals#boat-trips'),
-      gradient: 'ocean-gradient'
-    },
-    {
-      icon: Palette,
-      title: 'Board Art',
-      description: 'Transform your surfboard into a masterpiece with our custom art services, blending traditional Indonesian motifs with modern designs.',
-      features: ['Hand-painted artwork', 'Resin tinting', 'Traditional patterns', 'Custom designs'],
-      cta: 'View Gallery',
-      action: () => window.location.href = '/gallery',
       gradient: 'wood-gradient'
     },
     {
@@ -70,7 +52,7 @@ const ServiceCards = () => {
       description: 'Professional surfboard repairs using traditional techniques and modern materials to restore your board to peak condition.',
       features: ['Quick turnaround', 'Quality materials', 'Color matching', 'Structural integrity'],
       cta: 'Get Repair Quote',
-      action: () => window.open('https://wa.me/62081236302148?text=Hello%20BANYU,%20I%20need%20ding%20repair%20for%20my%20board.%20Please%20provide%20a%20quote.', '_blank'),
+      action: () => window.open('https://wa.me/50368603250?text=Hello%20Papaya%20Surfboards,%20I%20need%20ding%20repair%20for%20my%20board.%20Please%20provide%20a%20quote.', '_blank'),
       gradient: 'sand-gradient'
     }
   ];
@@ -88,7 +70,7 @@ const ServiceCards = () => {
               <div className="w-24 h-1 bg-ocean-medium mx-auto mb-6"></div>
               <p className="text-lg text-muted-foreground max-w-3xl mx-auto leading-relaxed">
                 From handcrafted custom boards to professional repairs and surf instruction, 
-                we offer everything you need for your surfing journey in Lombok.
+                we offer everything you need for your surfing journey in El Salvador.
               </p>
             </div>
 

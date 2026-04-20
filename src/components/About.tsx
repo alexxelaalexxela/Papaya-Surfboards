@@ -5,23 +5,23 @@ const About = () => {
   const features = [
     {
       icon: Waves,
-      title: 'Handcrafted Excellence',
-      description: 'Every board is shaped by hand using traditional techniques passed down through generations of Indonesian craftsmen.'
+      title: 'Handcrafted Quality',
+      description: 'Every surfboard is prepared with care to match local wave conditions and each surfer\'s style.'
     },
     {
       icon: Heart,
       title: 'Passion for Surf',
-      description: 'Born from our love for Lombok\'s incredible waves and the desire to create boards that enhance your connection with the ocean.'
+      description: 'Papaya Surfboards is built around a love for the ocean and a commitment to helping surfers progress with confidence.'
     },
     {
       icon: Users,
-      title: 'Community Roots',
-      description: 'Deeply rooted in Gerupuk Village, we support local talent and contribute to the growth of Indonesia\'s surf culture.'
+      title: 'Community First',
+      description: 'From first-timers to experienced riders, we support the local surf community with friendly service and trusted advice.'
     },
     {
       icon: Award,
-      title: 'Lombok\'s First',
-      description: 'Proud to be Lombok\'s first dedicated shaping bay, pioneering custom surfboard craftsmanship in Nusa Tenggara Barat.'
+      title: 'All-in-One Surf Shop',
+      description: 'Custom boards, board rentals, surf lessons, and ding repairs - everything in one place at Papaya Surfboards Playa.'
     }
   ];
 
@@ -36,8 +36,7 @@ const About = () => {
             </h2>
             <div className="w-24 h-1 bg-ocean-medium mx-auto mb-6"></div>
             <p className="text-lg text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-              From the pristine waters of Gerupuk to the hands of master craftsmen, 
-              BANYU represents the perfect fusion of tradition and innovation in surfboard shaping.
+              Papaya Surfboards brings together shaping, rentals, and surf coaching so you can ride the best waves of El Salvador with the right setup.
             </p>
           </div>
 
@@ -45,28 +44,24 @@ const About = () => {
             {/* Story Content */}
             <div className="space-y-6">
               <h3 className="font-serif text-2xl font-semibold text-foreground">
-                Where Tradition Meets Innovation
+                Built Around Real Surf Needs
               </h3>
               <p className="text-muted-foreground leading-relaxed">
-                Founded in the heart of Gerupuk Village, BANYU Surfboards emerged from a simple yet profound vision: 
-                to create world-class surfboards that honor Indonesian craftsmanship while embracing modern design principles.
+                Located at Papaya Surfboards Playa, El Salvador, the shop helps surfers choose the right board for local conditions and personal goals.
               </p>
               <p className="text-muted-foreground leading-relaxed">
-                Our master shapers combine decades of woodworking tradition with cutting-edge surfboard technology, 
-                creating boards that are not just functional tools, but works of art that tell the story of Lombok's 
-                rich cultural heritage and incredible waves.
+                Whether you need a custom shape, a rental for your trip, or a fast ding repair, our team keeps the process simple and practical.
               </p>
               <p className="text-muted-foreground leading-relaxed">
-                Every board that leaves our shaping bay carries with it the spirit of Indonesian craftsmanship 
-                and the soul of Lombok's legendary surf breaks.
+                We focus on quality equipment, clear recommendations, and reliable service so you can spend more time in the water.
               </p>
             </div>
 
             {/* Image */}
             <div className="relative">
               <img 
-                src="/images/about.jpg" 
-                alt="BANYU shaping bay in Gerupuk Village"
+                src="/images/papaya-surf-training.png" 
+                alt="Papaya Surfboards surf training on the beach"
                 className="rounded-lg wood-shadow w-full"
               />
               <div className="absolute inset-0 rounded-lg ring-1 ring-wood-medium opacity-20"></div>

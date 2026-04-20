@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Instagram, MapPin, Clock, Phone, Mail } from 'lucide-react';
+import { MapPin, Clock, Phone } from 'lucide-react';
 import banyuLogo from '@/assets/banyu-logo.png';
 
 const Footer = () => {
@@ -13,24 +13,16 @@ const Footer = () => {
           {/* Brand & Logo */}
           <div className="md:col-span-1">
             <div className="flex items-center space-x-3 mb-4">
-              <img src={banyuLogo} alt="BANYU Surfboards" className="h-10 w-10" />
+              <img src={banyuLogo} alt="Papaya Surfboards" className="h-10 w-10" />
               <div>
-                <h3 className="font-serif text-xl font-bold">BANYU</h3>
+                <h3 className="font-serif text-xl font-bold">PAPAYA</h3>
                 <p className="text-sm opacity-80">SURFBOARDS</p>
               </div>
             </div>
             <p className="text-sm opacity-80 mb-4">
-              Lombok's 1st Shaping Bay — Handshaped Custom Boards
+              Papaya Surfboards Playa, El Salvador
             </p>
-            <a
-              href="https://instagram.com/banyu_surfboards"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center space-x-2 text-sm hover:text-ocean-light transition-colors"
-            >
-              <Instagram className="h-4 w-4" />
-              <span>@banyu_surfboards</span>
-            </a>
+            <p className="text-sm opacity-80">WhatsApp support available every day.</p>
           </div>
 
           {/* Quick Links */}
@@ -59,7 +51,7 @@ const Footer = () => {
               </li>
               <li>
                 <a 
-                  href="https://wa.me/62081236302148?text=Hello%20BANYU,%20I%20need%20ding%20repair%20for%20my%20board"
+                  href="https://wa.me/50368603250?text=Hello%20Papaya%20Surfboards,%20I%20need%20ding%20repair%20for%20my%20board"
                   className="text-sm opacity-80 hover:opacity-100 hover:text-ocean-light transition-colors"
                 >
                   Ding Repairs
@@ -75,29 +67,19 @@ const Footer = () => {
               <li className="flex items-start space-x-2 text-sm">
                 <MapPin className="h-4 w-4 mt-0.5 flex-shrink-0" />
                 <span className="opacity-80">
-                  <a href="https://www.google.com/maps/search/?api=1&query=Banyu%20Surfboards%2C%20Pengembur%2C%20Pujut%2C%20Central%20Lombok%20Regency%2C%20West%20Nusa%20Tenggara%2083573" target="_blank" rel="noreferrer" className="hover:underline">
-                    Banyu Surfboards, Pengembur, Pujut<br />
-                    Central Lombok Regency<br />
-                    West Nusa Tenggara 83573
+                  <a href="https://www.google.com/maps/search/?api=1&query=Papaya%20Surfboards%20Playa%2C%20El%20Salvador" target="_blank" rel="noreferrer" className="hover:underline">
+                    Papaya Surfboards Playa<br />
+                    El Salvador
                   </a>
                 </span>
               </li>
               <li className="flex items-center space-x-2 text-sm">
                 <Phone className="h-4 w-4 flex-shrink-0" />
                 <a 
-                  href="https://wa.me/62081236302148"
+                  href="https://wa.me/50368603250"
                   className="opacity-80 hover:opacity-100 hover:text-ocean-light transition-colors"
                 >
-                  WhatsApp: +62081236302148
-                </a>
-              </li>
-              <li className="flex items-center space-x-2 text-sm">
-                <Mail className="h-4 w-4 flex-shrink-0" />
-                <a 
-                  href="mailto:hello@banyu-surfboards.com"
-                  className="opacity-80 hover:opacity-100 hover:text-ocean-light transition-colors"
-                >
-                  hello@banyu-surfboards.com
+                  WhatsApp: +503 6860 3250
                 </a>
               </li>
             </ul>
@@ -121,7 +103,7 @@ const Footer = () => {
         {/* Bottom Bar */}
         <div className="border-t border-wood-medium mt-8 pt-6 flex flex-col md:flex-row justify-between items-center">
           <p className="text-sm opacity-60">
-            © {currentYear} BANYU Surfboards. All rights reserved.
+            © {currentYear} Papaya Surfboards. All rights reserved.
           </p>
           <div className="flex space-x-4 mt-4 md:mt-0">
             <Link to="/privacy" className="text-sm opacity-60 hover:opacity-80 transition-colors">

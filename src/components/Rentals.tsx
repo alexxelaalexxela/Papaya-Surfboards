@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowRight, Waves } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import rentals from '@/data/rentals.json';
@@ -11,7 +11,7 @@ const Rentals = () => {
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-12">
             <h2 className="font-serif text-3xl md:text-4xl font-bold">Board Rental</h2>
-            <p className="text-muted-foreground mt-3">Quality boards for all levels. Daily and weekly rates available.</p>
+            <p className="text-muted-foreground mt-3">Quality boards for all levels in Playa, El Salvador. Daily and weekly rates available.</p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -29,8 +29,8 @@ const Rentals = () => {
                     <span>{item.type} • {item.size} • {item.volume}</span>
                   </div>
                   <div className="flex items-center justify-between text-sm">
-                    <span><strong>Daily:</strong> {new Intl.NumberFormat('id-ID', { style: 'currency', currency: 'IDR', maximumFractionDigits: 0 }).format(item.dailyRate)}</span>
-                    <span><strong>Weekly:</strong> {new Intl.NumberFormat('id-ID', { style: 'currency', currency: 'IDR', maximumFractionDigits: 0 }).format(item.weeklyRate)}</span>
+                    <span><strong>Daily:</strong> {new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 }).format(item.dailyRate)}</span>
+                    <span><strong>Weekly:</strong> {new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 }).format(item.weeklyRate)}</span>
                   </div>
                 </CardContent>
               </Card>
@@ -39,7 +39,7 @@ const Rentals = () => {
 
           <div className="text-center mt-10">
             <Button asChild size="lg">
-              <a href="https://wa.me/62081236302148?text=Hello%20BANYU,%20I'd%20like%20to%20rent%20a%20board%20(please%20share%20availability).">
+              <a href="https://wa.me/50368603250?text=Hello%20Papaya%20Surfboards,%20I'd%20like%20to%20rent%20a%20board%20(please%20share%20availability).">
                 Book a Rental
                 <ArrowRight className="w-4 h-4 ml-2" />
               </a>
