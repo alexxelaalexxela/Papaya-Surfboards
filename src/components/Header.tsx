@@ -28,7 +28,7 @@ const Header = () => {
             <img 
               src={banyuLogo} 
               alt="Papaya Surfboards" 
-              className="h-10 w-10 transition-transform group-hover:scale-105"
+              className="h-10 w-10 rounded-full object-cover transition-transform group-hover:scale-105"
             />
             <div>
               <h1 className="font-serif text-xl font-bold text-foreground">PAPAYA</h1>

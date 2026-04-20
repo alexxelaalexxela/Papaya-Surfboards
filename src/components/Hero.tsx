@@ -20,7 +20,7 @@ const Hero = () => {
         <img 
           src={banyuLogo}
           alt="Papaya Surfboards"
-          className="h-24 w-24 md:h-32 md:w-32 mx-auto mb-6 drop-shadow-lg"
+          className="h-24 w-24 md:h-32 md:w-32 mx-auto mb-6 rounded-full object-cover drop-shadow-lg"
         />
         <a
           href="https://www.google.com/maps/search/?api=1&query=Papaya%20Surfboards%20Playa%2C%20El%20Salvador"

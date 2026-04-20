@@ -13,7 +13,7 @@ const Footer = () => {
           {/* Brand & Logo */}
           <div className="md:col-span-1">
             <div className="flex items-center space-x-3 mb-4">
-              <img src={banyuLogo} alt="Papaya Surfboards" className="h-10 w-10" />
+              <img src={banyuLogo} alt="Papaya Surfboards" className="h-10 w-10 rounded-full object-cover" />
               <div>
                 <h3 className="font-serif text-xl font-bold">PAPAYA</h3>
                 <p className="text-sm opacity-80">SURFBOARDS</p>
