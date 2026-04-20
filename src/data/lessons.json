@@ -5,8 +5,8 @@
     "duration": "120 minutes",
     "level": "All levels",
     "includes": ["Board & leash", "Rashguard", "Transport to spot"],
-    "price": 600000,
-    "currency": "IDR",
+    "price": 85,
+    "currency": "USD",
     "description": "One-on-one coaching tailored to your goals."
   },
   {
@@ -15,8 +15,8 @@
     "duration": "120 minutes",
     "level": "Beginner to Intermediate",
     "includes": ["Boards & leashes", "Rashguards", "Transport to spot"],
-    "price": 400000,
-    "currency": "IDR",
+    "price": 55,
+    "currency": "USD",
     "perPerson": true,
     "description": "Learn in a fun and safe group setting."
   }

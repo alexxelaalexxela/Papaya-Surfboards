@@ -30,7 +30,7 @@ const Lessons = () => {
                     ))}
                   </ul>
                   <div className="text-lg font-semibold">
-                    {new Intl.NumberFormat('id-ID', { style: 'currency', currency: 'IDR', maximumFractionDigits: 0 }).format(item.price)}{item.perPerson ? ' / person' : ''}
+                    {new Intl.NumberFormat('en-US', { style: 'currency', currency: item.currency || 'USD', maximumFractionDigits: 0 }).format(item.price)}{item.perPerson ? ' / person' : ''}
                   </div>
                   <Button asChild className="mt-4 w-full">
                     <a href={`https://wa.me/50368603250?text=${encodeURIComponent(`Hello Papaya Surfboards, I'd like to book: ${item.type} (${item.duration}). Level: ${item.level}.`)}`}>
